@@ -1,4 +1,4 @@
-# Vanguard A/B Hypothesis Testing — Ironhack Data Analytics Project
+# Vanguard Assurance UX/UI A/B Hypothesis Testing Analysis
 
 ## 📊 Tableau Dashboard Preview
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-This project analyzes the results of a real-world A/B experiment conducted by **Vanguard**, one of the world's largest investment management companies. Vanguard tested a redesigned digital onboarding interface against their existing one to determine whether the new UI improved client completion rates and if the difference met the newly set Threshold of 5%.
+This project analyzes the results of a real-world A/B experiment conducted by **Vanguard Assurance**, one of the world's largest investment management companies. Vanguard tested a redesigned digital onboarding interface against their existing one to determine whether the new UI improved client completion rates and if the difference met the newly set Threshold of 5%.
 
 The analysis covers funnel performance, error rates, time-on-step behavior, and demographic breakdowns — with formal hypothesis testing to validate findings.
 
