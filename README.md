@@ -4,11 +4,22 @@
 
 ![Vanguard Dashboard](screenshot_dashboard.png)
 
-## Overview
+> **Learning project:** This project was completed as part of my Data Analytics training at Ironhack Berlin. It was a collaborative analysis of the Vanguard Digital Experiment dataset, focused on developing practical experience in data cleaning, exploratory analysis, statistical hypothesis testing and Tableau.
 
-This project analyzes the results of a real-world A/B experiment conducted by **Vanguard Assurance**, one of the world's largest investment management companies. Vanguard tested a redesigned digital onboarding interface against their existing one to determine whether the new UI improved client completion rates and if the difference met the newly set Threshold of 5%.
+## Project Objective
 
-The analysis covers funnel performance, error rates, time-on-step behavior, and demographic breakdowns — with formal hypothesis testing to validate findings.
+The objective was to investigate whether a redesigned digital onboarding interface produced measurable differences in user completion behaviour compared with the existing interface.
+
+The analysis explored:
+
+- Completion rates
+- Error rates
+- Funnel behaviour
+- Time spent on different steps
+- Demographic characteristics
+- Statistical significance of observed differences
+
+The project was primarily a learning exercise in applying statistical and analytical methods to a business question rather than professional work conducted for Vanguard Assurance.
 
 ---
 
